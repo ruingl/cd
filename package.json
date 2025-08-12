@@ -1,0 +1,13 @@
+{
+  "name": "@ruingl/cd",
+  "version": "0.0.1",
+  "description": "Call your functions better with CallDeluxe",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Rui Reogo",
+  "license": "ISC",
+  "type": "commonjs"
+}
